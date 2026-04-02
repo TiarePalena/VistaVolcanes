@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parcelas Vista Volcanes — Temuco, Región de La Araucanía</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/x-icon" href="FAVICON.ICO" />
+  <script>
+    window.libphonenumber_parse = null;
+    import('https://cdn.jsdelivr.net/npm/libphonenumber-js@1.10.53/max/index.js').then(module => {
+      window.parsePhoneNumber = module.parsePhoneNumber;
+    });
+  </script>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="logo">Parcelas <span>Vista Volcanes</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#proyecto">Proyecto</a>
+      <a href="#caracteristicas">Características</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#entorno">Entorno</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="proyecto">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="imagenes/VIDEO%20VISTA%20VOLCANES%20WEB.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-content">
+      <p class="tagline">Temuco · Región de La Araucanía</p>
+      <h1>Parcelas Vista Volcanes</h1>
+      <p>Agro parcelas desde 5.000 m² rodeadas de naturaleza, con vistas a los volcanes del sur de Chile. A solo 12 minutos de Temuco y 10 de Lautaro.</p>
+      <a href="#contacto" class="btn">Solicitar cotización</a>
+    </div>
+  </section>
+
+  <!-- FEATURES ROW -->
+  <section class="features-row">
+    <div class="feature-card">
+      <div class="feat-label">Superficie desde</div>
+      <h3>5.000 m²</h3>
+      <p>Agro parcelas de hasta 12.000 m²</p>
+    </div>
+    <div class="feature-card">
+      <div class="feat-label">Precio desde</div>
+      <h3>UF 1.000</h3>
+      <p>Con opción a crédito directo</p>
+    </div>
+    <div class="feature-card">
+      <div class="feat-label">Total de</div>
+      <h3>78 parcelas</h3>
+      <p>ROL propio · Subdivisión aprobada por SAG</p>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <p>Parcelas Vista Volcanes te espera. Descubre un proyecto donde estarás realmente conectado con la naturaleza. No esperes más para hacer realidad tu sueño de disfrutar lo mejor del sur.</p>
+    <p>Si sueñas con regresar al campo y crees en explotaciones pequeñas y sostenibles con base en una agricultura más ecológica, encuentra tu lugar en Vista Volcanes.</p>
+  </section>
+
+  <!-- CTA BANNER -->
+  <div class="cta-banner">
+    <a href="#contacto">Solicitar cotización</a>
+  </div>
+
+  <!-- UBICACIÓN -->
+  <section class="ubicacion" id="ubicacion">
+    <div class="ubicacion-grid">
+      <div class="ubicacion-text">
+        <h3>Ubicación Estratégica</h3>
+        <p>Las Parcelas Vista Volcanes se encuentran ubicadas entre Temuco y Lautaro, por la Carretera Panamericana Sur (Ruta 5). Una zona de campo a pocos minutos de Temuco, capital regional y núcleo relevante de actividades económicas, académicas y culturales.</p>
+        <div class="ubicacion-stats">
+          <div class="stat">
+            <div class="icon">&bull;</div>
+            <span>12 minutos de Temuco (14 km)</span>
+          </div>
+          <div class="stat">
+            <div class="icon">&bull;</div>
+            <span>10 minutos de Lautaro (11 km)</span>
+          </div>
+          <div class="stat">
+            <div class="icon">&bull;</div>
+            <span>30 minutos del Aeropuerto Araucanía (45 km)</span>
+          </div>
+        </div>
+      </div>
+      <div class="ubicacion-img">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80" alt="Vista Parcelas Vista Volcanes" />
+      </div>
+    </div>
+    <!-- MAPA -->
+    <div style="max-width:1200px;margin:50px auto 0;border-radius:10px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.15)">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d12500!2d-72.464967!3d-38.616195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzjCsDM2JzU4LjMiUyA3MsKwMjcnNTMuOSJX!5e1!3m2!1ses!2scl!4v1711000000000" width="100%" height="450" style="border:none;display:block" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <!-- TU NUEVO ENTORNO -->
+  <section class="parque" id="caracteristicas">
+    <div class="parque-grid">
+      <div class="parque-text">
+        <div class="overline">Tu nuevo estilo de vida</div>
+        <h2>Vida de Campo, Cerca de la Ciudad</h2>
+        <p>Un lugar ideal para vivir en el campo y llevar un estilo de vida sostenible y en contacto con la naturaleza. Podrás producir tus alimentos, cultivar tu propia huerta o plantar frutales, siempre manteniendo la cómoda cercanía con la ciudad.</p>
+        <p>Disfruta tu agro parcela con vistas de ensueño a praderas, los volcanes de la región y al paisaje del sur, con una ubicación estratégica en el centro de la región.</p>
+      </div>
+      <div class="parque-img">
+        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800&q=80" alt="Vida de campo en Vista Volcanes" />
+      </div>
+    </div>
+  </section>
+
+  <!-- INVERSIÓN SEGURA -->
+  <section class="pesca">
+    <div class="pesca-grid">
+      <div class="pesca-img">
+        <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800&q=80" alt="Agro parcelas Vista Volcanes" />
+      </div>
+      <div class="pesca-text">
+        <h2>Invierte con Seguridad</h2>
+        <p>78 Agro Parcelas con ROL propio y subdivisión aprobada por el SAG. Primera etapa en venta de solo 21 Agro Parcelas, desde 5.000 metros cuadrados.</p>
+        <p>Aprovecha toda la plusvalía comprando en el lanzamiento. Precios que no se repetirán. Desde 1.000 UF con opción a crédito directo.</p>
+        <span class="highlight">ROL Propio · Aprobado por SAG · Crédito Directo</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATRACTIVOS -->
+  <section class="club">
+    <div class="section-heading">
+      <div class="overline">Lo que te espera en</div>
+      <h2>Parcelas Vista Volcanes</h2>
+    </div>
+    <div class="atractivos-grid">
+      <div class="atractivo-card">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80" alt="Praderas del Sur" />
+        <div class="card-label">Praderas del Sur</div>
+      </div>
+      <div class="atractivo-card">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&q=80" alt="Entorno Natural" />
+        <div class="card-label">Entorno Natural</div>
+      </div>
+      <div class="atractivo-card">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Vistas a Volcanes" />
+        <div class="card-label">Vistas a Volcanes</div>
+      </div>
+      <div class="atractivo-card">
+        <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800&q=80" alt="Agricultura Ecológica" />
+        <div class="card-label">Agricultura Ecológica</div>
+      </div>
+      <div class="atractivo-card">
+        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&q=80" alt="Huerta Propia" />
+        <div class="card-label">Huerta Propia</div>
+      </div>
+      <div class="atractivo-card">
+        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800&q=80" alt="Vida de Campo" />
+        <div class="card-label">Vida de Campo</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <div class="cta-banner">
+    <a href="#contacto">Solicitar cotización</a>
+  </div>
+
+  <!-- ENTORNO Y CERCANÍAS -->
+  <section class="borde" id="entorno">
+    <div class="borde-header">
+      <h2>Entorno y Cercanías</h2>
+      <p>En el centro de la región, estarás cerca de Parques Nacionales, Centros de Ski, Termas y de una amplia oferta de actividades culturales y de turismo.</p>
+    </div>
+    <div class="borde-grid">
+      <div class="borde-card">
+        <div class="time">12 min</div>
+        <h4>Temuco</h4>
+        <p>Capital regional con todos los servicios, comercio, gastronomía y cultura.</p>
+      </div>
+      <div class="borde-card">
+        <div class="time">10 min</div>
+        <h4>Lautaro</h4>
+        <p>Ciudad cercana con servicios básicos y acceso a la Ruta 5.</p>
+      </div>
+      <div class="borde-card">
+        <div class="time">30 min</div>
+        <h4>Aeropuerto Araucanía</h4>
+        <p>Conectividad aérea directa con Santiago y otras ciudades del país.</p>
+      </div>
+      <div class="borde-card">
+        <div class="time">1h 20 min</div>
+        <h4>Villarrica</h4>
+        <p>Lago, volcán y termas. Uno de los destinos más atractivos del sur.</p>
+      </div>
+      <div class="borde-card">
+        <div class="time">1h 50 min</div>
+        <h4>Pucón</h4>
+        <p>Capital del turismo aventura: volcán, kayak, rafting y termas.</p>
+      </div>
+      <div class="borde-card">
+        <div class="time">1h 25 min</div>
+        <h4>Parque Nacional Conguillío</h4>
+        <p>Araucarias milenarias, volcán Llaima y senderos de bosque nativo.</p>
+      </div>
+      <div class="borde-card">
+        <div class="time">1h 20 min</div>
+        <h4>Centro de Ski Araucarias</h4>
+        <p>Ski en el Volcán Llaima con vistas panorámicas a la región.</p>
+      </div>
+      <div class="borde-card">
+        <div class="time">1h 50 min</div>
+        <h4>Centro de Ski Corralco</h4>
+        <p>Ski en el Volcán Malalcahuello, nieve de calidad y paisajes únicos.</p>
+      </div>
+      <div class="borde-card">
+        <div class="time">1h 35 min</div>
+        <h4>Termas Malalcahuello</h4>
+        <p>Relajo en aguas termales rodeadas de bosque nativo y volcanes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIVE EL SUR -->
+  <section class="atracciones">
+    <div class="container">
+      <h2>Vive en el Sur de Chile</h2>
+      <p>Rodeado de un ambiente natural, amplio y tranquilo. Parques nacionales, volcanes, centros de ski, termas y la cultura del sur. Todo al alcance desde Parcelas Vista Volcanes.</p>
+      <a href="#contacto" class="btn">Solicitar cotización</a>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80" alt="Parcelas Vista Volcanes 1" />
+    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Parcelas Vista Volcanes 2" />
+    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&q=80" alt="Parcelas Vista Volcanes 3" />
+    <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800&q=80" alt="Parcelas Vista Volcanes 4" />
+  </div>
+
+  <!-- ¿POR QUÉ VISTA VOLCANES? -->
+  <section class="desarrollo">
+    <h2>¿Por qué Parcelas Vista Volcanes?</h2>
+    <p>Todo lo que buscas en un solo lugar: naturaleza, conectividad y calidad de vida.</p>
+    <div class="desarrollo-cards">
+      <div class="desarrollo-card">
+        <h4>Vida de Campo Sostenible</h4>
+        <p>Cultiva tu huerta, planta frutales y vive en contacto con la naturaleza. Agro parcelas pensadas para la agricultura ecológica y sostenible.</p>
+      </div>
+      <div class="desarrollo-card">
+        <h4>Inversión Segura con ROL Propio</h4>
+        <p>78 parcelas con ROL propio y subdivisión aprobada por el SAG. Documentación legal completa para tu tranquilidad.</p>
+      </div>
+      <div class="desarrollo-card">
+        <h4>Ubicación Privilegiada</h4>
+        <p>A 12 minutos de Temuco por Ruta 5. Cerca de parques nacionales, centros de ski, termas y los mejores atractivos de La Araucanía.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contacto" id="contacto">
+    <div class="contacto-grid">
+      <div class="contacto-info">
+        <h2>Contáctanos</h2>
+        <p>Reserva tu sueño, encuentra tu agro parcela.</p>
+        <p>Lugar perfecto para iniciar un nuevo proyecto de vida en el corazón del Sur de Chile.</p>
+        <p style="margin-top:12px">Parcelación agrícola respetuosa e integrada con su entorno.</p>
+        <p style="margin-top:12px">Inversión segura. Participa en el lanzamiento de un proyecto único.</p>
+        <p style="margin-top:24px">
+          <a href="https://www.instagram.com/vista_volcanes/" target="_blank" style="display:inline-flex;align-items:center;gap:8px;padding:10px 22px;background:#E1306C;color:#fff;border-radius:6px;font-size:.85rem;font-weight:600;transition:background .3s">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            Síguenos en Instagram
+          </a>
+        </p>
+        <p style="margin-top:24px;opacity:.7">Temuco – Lautaro, Región de La Araucanía, Chile</p>
+      </div>
+      <form class="contacto-form" action="https://formsubmit.co/edwardscorretajes@gmail.com" method="POST">
+        <input type="text" name="name" placeholder="Nombre y Apellido" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <div class="phone-input-group">
+          <input type="tel" name="phone" id="phoneInput" placeholder="Teléfono" />
+          <span class="phone-error" id="phoneError"></span>
+        </div>
+        <textarea name="message" placeholder="Mensaje"></textarea>
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_next" value="thankyou.html" />
+        <button type="submit">Enviar mensaje</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><span>Parcelas Vista Volcanes</span> &copy; 2026 — Todos los derechos reservados · Temuco – Lautaro, Región de La Araucanía</p>
+  </footer>
+
+  <!-- SCROLL TO TOP -->
+  <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0})">↑</button>
+
+  <script>
+    // Navbar scroll effect
+    window.addEventListener('scroll',()=>{
+      document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>80);
+      document.getElementById('scrollTop').classList.toggle('visible',window.scrollY>600);
+    });
+
+    // Hamburger menu
+    document.getElementById('hamburger').addEventListener('click',()=>{
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+
+    // Close menu on link click
+    document.querySelectorAll('.nav-links a').forEach(a=>{
+      a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open'));
+    });
+
+    // Intersection Observer for fade-in
+    const obs=new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity=1;e.target.style.transform='translateY(0)'}});
+    },{threshold:.15});
+    document.querySelectorAll('.ubicacion-grid,.parque-grid,.pesca-grid,.borde-grid,.equip-grid,.atractivos-grid,.contacto-grid,.desarrollo-cards').forEach(el=>{
+      el.style.opacity=0;el.style.transform='translateY(30px)';el.style.transition='opacity .7s,transform .7s';
+      obs.observe(el);
+    });
+
+    // Validación de teléfono con libphonenumber-js
+    const phoneInput = document.getElementById('phoneInput');
+    const phoneError = document.getElementById('phoneError');
+
+    phoneInput.addEventListener('input', (e) => {
+      let phone = e.target.value;
+      const phoneTrim = phone.trim().replace(/\s/g, '');
+      if (!phoneTrim) { phoneError.textContent = ''; return; }
+      try {
+        let parsed = null;
+        if (phoneTrim.startsWith('+')) {
+          parsed = window.parsePhoneNumber(phoneTrim);
+        } else {
+          parsed = window.parsePhoneNumber(phoneTrim, 'CL');
+        }
+        if (!parsed || !parsed.isValid()) {
+          phoneError.textContent = '❌ Número de teléfono inválido';
+          phoneError.style.color = '#d32f2f';
+        } else {
+          phoneError.textContent = '✓ ' + parsed.formatInternational();
+          phoneError.style.color = '#4caf50';
+        }
+      } catch (error) {
+        phoneError.textContent = '❌ Formato de teléfono inválido';
+        phoneError.style.color = '#d32f2f';
+      }
+    });
+  </script>
+</body>
+</html>
