@@ -9,6 +9,31 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" type="image/x-icon" href="FAVICON%20VISTAVOLVANES%20(1).ICO" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M85881CT1F"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-M85881CT1F');
+  </script>
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '927571986634753');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=927571986634753&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
   <script>
     window.libphonenumber_parse = null;
     import('https://cdn.jsdelivr.net/npm/libphonenumber-js@1.10.53/max/index.js').then(module => {
@@ -41,7 +66,9 @@
     <div class="hero-content">
       <p class="tagline">Temuco · Región de La Araucanía</p>
       <h1>Parcelas Vista Volcanes</h1>
-      <p>Agro parcelas desde 5.000 m² rodeadas de naturaleza, con vistas a los volcanes del sur de Chile. A solo 12 minutos de Temuco y 10 de Lautaro.</p>
+      <p>Agro parcelas desde 5.000 m² rodeadas de naturaleza, con vistas a los volcanes del sur de Chile.</p>
+      <p>A solo 12 minutos de Temuco y 10 de Lautaro.</p>
+      <p class="hero-price">Desde $45.000.000 <span>(UF 1.000)</span></p>
       <a href="#contacto" class="btn">Solicitar cotización</a>
     </div>
   </section>
@@ -143,38 +170,51 @@
       <div class="overline">Lo que te espera en</div>
       <h2>Parcelas Vista Volcanes</h2>
     </div>
-    <div class="atractivos-grid">
-      <div class="atractivo-card">
-        <img src="imagenes/galeria9.jpg" alt="Praderas del Sur" />
-        <div class="card-label">Praderas del Sur</div>
+    <div class="foto-carousel">
+      <div class="foto-carousel-wrapper" id="fotoWrapper">
+        <div class="foto-carousel-track" id="fotoTrack">
+          <div class="foto-slide"><img src="imagenes/galeria1.jpg" alt="Parcelas Vista Volcanes" /></div>
+          <div class="foto-slide"><img src="imagenes/galeria2.jpg" alt="Parcelas Vista Volcanes" /></div>
+          <div class="foto-slide"><img src="imagenes/galeria3.jpg" alt="Parcelas Vista Volcanes" /></div>
+          <div class="foto-slide"><img src="imagenes/galeria4.jpg" alt="Parcelas Vista Volcanes" /></div>
+          <div class="foto-slide"><img src="imagenes/galeria5.jpg" alt="Parcelas Vista Volcanes" /></div>
+          <div class="foto-slide"><img src="imagenes/galeria6.jpg" alt="Parcelas Vista Volcanes" /></div>
+          <div class="foto-slide"><img src="imagenes/galeria7.jpg" alt="Parcelas Vista Volcanes" /></div>
+          <div class="foto-slide"><img src="imagenes/galeria8.jpg" alt="Parcelas Vista Volcanes" /></div>
+          <div class="foto-slide"><img src="imagenes/galeria9.jpg" alt="Parcelas Vista Volcanes" /></div>
+          <div class="foto-slide"><img src="imagenes/galeria10.jpg" alt="Parcelas Vista Volcanes" /></div>
+          <div class="foto-slide"><img src="imagenes/galeria11.jpg" alt="Parcelas Vista Volcanes" /></div>
+          <div class="foto-slide"><img src="imagenes/galeria12.jpg" alt="Parcelas Vista Volcanes" /></div>
+          <div class="foto-slide"><img src="imagenes/galeria13.jpg" alt="Parcelas Vista Volcanes" /></div>
+          <div class="foto-slide"><img src="imagenes/galeria14.jpg" alt="Parcelas Vista Volcanes" /></div>
+        </div>
       </div>
-      <div class="atractivo-card">
-        <img src="imagenes/galeria10.jpg" alt="Entorno Natural" />
-        <div class="card-label">Entorno Natural</div>
-      </div>
-      <div class="atractivo-card">
-        <img src="imagenes/galeria13.jpg" alt="Vistas a Volcanes" />
-        <div class="card-label">Vistas a Volcanes</div>
-      </div>
-      <div class="atractivo-card">
-        <img src="imagenes/galeria11.jpg" alt="Agricultura Ecológica" />
-        <div class="card-label">Agricultura Ecológica</div>
-      </div>
-      <div class="atractivo-card">
-        <img src="imagenes/huerta.jpg" alt="Huerta Propia" />
-        <div class="card-label">Huerta Propia</div>
-      </div>
-      <div class="atractivo-card">
-        <img src="imagenes/galeria7.jpg" alt="Vida de Campo" />
-        <div class="card-label">Vida de Campo</div>
-      </div>
+      <button class="foto-carousel-btn foto-prev" id="fotoPrev" aria-label="Anterior">&#8249;</button>
+      <button class="foto-carousel-btn foto-next" id="fotoNext" aria-label="Siguiente">&#8250;</button>
+      <div class="foto-carousel-dots" id="fotoDots"></div>
     </div>
   </section>
 
-  <!-- CTA BANNER -->
-  <div class="cta-banner">
-    <a href="#contacto">Solicitar cotización</a>
+  <!-- LIGHTBOX -->
+  <div class="foto-lightbox" id="fotoLightbox" role="dialog" aria-modal="true">
+    <button class="foto-lb-close" id="fotoLbClose" aria-label="Cerrar">&times;</button>
+    <button class="foto-lb-btn foto-lb-prev" id="fotoLbPrev" aria-label="Anterior">&#8249;</button>
+    <div class="foto-lb-content">
+      <img id="fotoLbImg" src="" alt="Parcelas Vista Volcanes" />
+      <div class="foto-lb-counter" id="fotoLbCounter"></div>
+    </div>
+    <button class="foto-lb-btn foto-lb-next" id="fotoLbNext" aria-label="Siguiente">&#8250;</button>
   </div>
+
+  <!-- MASTER PLAN 360° -->
+  <section class="masterplan360">
+    <div class="section-heading">
+      <h2>Master Plan 360° Interactivo</h2>
+    </div>
+    <div class="masterplan360-wrapper">
+      <iframe width="100%" height="500" src="https://virtualplan360.cl/masterplan/parcelas_vista_volcanes/index.html" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+    </div>
+  </section>
 
   <!-- ENTORNO Y CERCANÍAS -->
   <section class="borde" id="entorno">
@@ -213,33 +253,12 @@
         <h4>Parque Nacional Conguillío</h4>
         <p>Araucarias milenarias, volcán Llaima y senderos de bosque nativo.</p>
       </div>
-      <div class="borde-card">
-        <div class="time">1h 20 min</div>
-        <h4>Centro de Ski Araucarias</h4>
-        <p>Ski en el Volcán Llaima con vistas panorámicas a la región.</p>
-      </div>
-      <div class="borde-card">
-        <div class="time">1h 50 min</div>
-        <h4>Centro de Ski Corralco</h4>
-        <p>Ski en el Volcán Malalcahuello, nieve de calidad y paisajes únicos.</p>
-      </div>
-      <div class="borde-card">
-        <div class="time">1h 35 min</div>
-        <h4>Termas Malalcahuello</h4>
-        <p>Relajo en aguas termales rodeadas de bosque nativo y volcanes.</p>
-      </div>
-    </div>
   </section>
 
-  <!-- MASTER PLAN 360° -->
-  <section class="masterplan360">
-    <div class="section-heading">
-      <h2>Master Plan 360° Interactivo</h2>
-    </div>
-    <div class="masterplan360-wrapper">
-      <iframe width="100%" height="500" src="https://virtualplan360.cl/masterplan/parcelas_vista_volcanes/index.html" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
-    </div>
-  </section>
+  <!-- CTA BANNER -->
+  <div class="cta-banner">
+    <a href="#contacto">Solicitar cotización</a>
+  </div>
 
   <!-- VIVE EL SUR -->
   <section class="atracciones">
@@ -264,16 +283,16 @@
     <p>Todo lo que buscas en un solo lugar: naturaleza, conectividad y calidad de vida.</p>
     <div class="desarrollo-cards">
       <div class="desarrollo-card">
-        <h4>Vida de Campo Sostenible</h4>
-        <p>Cultiva tu huerta, planta frutales y vive en contacto con la naturaleza. Agro parcelas pensadas para la agricultura ecológica y sostenible.</p>
+        <h4>Ubicación Privilegiada</h4>
+        <p>A 12 minutos de Temuco por Ruta 5. Cerca de parques nacionales, centros de ski, termas y los mejores atractivos de La Araucanía.</p>
       </div>
       <div class="desarrollo-card">
         <h4>Inversión Segura con ROL Propio</h4>
         <p>78 parcelas con ROL propio y subdivisión aprobada por el SAG. Documentación legal completa para tu tranquilidad.</p>
       </div>
       <div class="desarrollo-card">
-        <h4>Ubicación Privilegiada</h4>
-        <p>A 12 minutos de Temuco por Ruta 5. Cerca de parques nacionales, centros de ski, termas y los mejores atractivos de La Araucanía.</p>
+        <h4>Vida de Campo Sostenible</h4>
+        <p>Cultiva tu huerta, planta frutales y vive en contacto con la naturaleza. Agro parcelas pensadas para la agricultura ecológica y sostenible.</p>
       </div>
     </div>
   </section>
@@ -377,6 +396,82 @@
         phoneError.style.color = '#d32f2f';
       }
     });
+
+    // Foto Carousel + Lightbox
+    (function() {
+      const track = document.getElementById('fotoTrack');
+      if (!track) return;
+      const dotsContainer = document.getElementById('fotoDots');
+      const slides = Array.from(track.querySelectorAll('.foto-slide'));
+      const imgSrcs = slides.map(function(s) { return s.querySelector('img').src; });
+      let current = 0;
+      let autoTimer;
+
+      // Carousel
+      function visible() { return window.innerWidth < 768 ? 1 : window.innerWidth < 1100 ? 2 : 3; }
+      function maxIndex() { return Math.max(0, slides.length - visible()); }
+      function slideStep() { return slides.length ? slides[0].offsetWidth + 24 : 0; }
+      function goTo(i) {
+        current = Math.max(0, Math.min(i, maxIndex()));
+        track.style.transform = 'translateX(-' + (current * slideStep()) + 'px)';
+        Array.from(dotsContainer.children).forEach(function(d, idx) { d.classList.toggle('active', idx === current); });
+      }
+      function buildDots() {
+        dotsContainer.innerHTML = '';
+        for (var i = 0; i <= maxIndex(); i++) {
+          var d = document.createElement('button');
+          d.className = 'foto-carousel-dot' + (i === current ? ' active' : '');
+          d.setAttribute('aria-label', 'Imagen ' + (i + 1));
+          (function(idx) { d.addEventListener('click', function() { goTo(idx); resetAuto(); }); })(i);
+          dotsContainer.appendChild(d);
+        }
+      }
+      function resetAuto() {
+        clearInterval(autoTimer);
+        autoTimer = setInterval(function() { goTo(current >= maxIndex() ? 0 : current + 1); }, 4500);
+      }
+      document.getElementById('fotoPrev').addEventListener('click', function() { goTo(current - 1); resetAuto(); });
+      document.getElementById('fotoNext').addEventListener('click', function() { goTo(current + 1); resetAuto(); });
+      window.addEventListener('resize', function() { current = 0; buildDots(); goTo(0); });
+      buildDots();
+      resetAuto();
+
+      // Lightbox
+      var lb = document.getElementById('fotoLightbox');
+      var lbImg = document.getElementById('fotoLbImg');
+      var lbCounter = document.getElementById('fotoLbCounter');
+      var lbIdx = 0;
+      function openLb(i) {
+        lbIdx = i;
+        lbImg.src = imgSrcs[lbIdx];
+        lbCounter.textContent = (lbIdx + 1) + ' / ' + imgSrcs.length;
+        lb.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeLb() {
+        lb.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+      function lbNav(dir) {
+        lbIdx = (lbIdx + dir + imgSrcs.length) % imgSrcs.length;
+        lbImg.src = imgSrcs[lbIdx];
+        lbCounter.textContent = (lbIdx + 1) + ' / ' + imgSrcs.length;
+      }
+      slides.forEach(function(slide, i) {
+        slide.style.cursor = 'zoom-in';
+        slide.addEventListener('click', function() { openLb(i); });
+      });
+      document.getElementById('fotoLbClose').addEventListener('click', closeLb);
+      document.getElementById('fotoLbPrev').addEventListener('click', function() { lbNav(-1); });
+      document.getElementById('fotoLbNext').addEventListener('click', function() { lbNav(1); });
+      lb.addEventListener('click', function(e) { if (e.target === lb) closeLb(); });
+      document.addEventListener('keydown', function(e) {
+        if (!lb.classList.contains('active')) return;
+        if (e.key === 'Escape') closeLb();
+        if (e.key === 'ArrowLeft') lbNav(-1);
+        if (e.key === 'ArrowRight') lbNav(1);
+      });
+    })();
   </script>
 </body>
 </html>
